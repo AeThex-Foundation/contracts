@@ -1,0 +1,27 @@
+# Environment
+.env
+.env.local
+
+# Hardhat
+cache/
+artifacts/
+typechain-types/
+
+# Dependencies
+node_modules/
+
+# Coverage
+coverage/
+coverage.json
+
+# Build
+dist/
+out/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
